@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profil - App de Divination</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="page">
+    <div class="screen">
+        <header class="header">
+            <a href="accueil.html" class="header__logo" aria-label="Retour à l'accueil"></a>
+            <h1 class="header__title">PROFIL</h1>
+        </header>
+
+        <main class="screen__content card">
+            <div class="card__tools">
+                <button type="button" class="back" aria-label="Retour"></button>
+                <a href="#" class="card__menu" aria-label="Paramètres">⚙️</a>
+            </div>
+
+            <span class="account__photo" role="img" aria-label="Photo de profil"></span>
+            <h2 class="card__name" data-pseudo></h2>
+
+            <!-- Générés par script.js -->
+            <section class="favs">
+                <h2 class="favs__title">Favoris</h2>
+                <nav class="circles" data-compte-favoris aria-label="Mes favoris"></nav>
+            </section>
+
+            <section class="favs">
+                <h2 class="favs__title">Vus récemment</h2>
+                <ul class="favs__list" data-recents></ul>
+            </section>
+        </main>
+
+        <nav class="tabbar" aria-label="Navigation de l'application">
+            <a href="#" class="tabbar__item" title="Prise de photos" aria-label="Prise de photos">📷</a>
+            <a href="favoris.html" class="tabbar__item" title="Liste des favoris" aria-label="Liste des favoris">❤️</a>
+            <a href="compte.html" class="tabbar__item" title="Gestion du compte" aria-label="Gestion du compte">👤</a>
+        </nav>
+    </div>
+</body>
+</html>
