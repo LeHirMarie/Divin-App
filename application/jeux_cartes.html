@@ -3,61 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jeux de cartes - Divin'app'</title>
+    <title>Jeux de cartes - App de Divination</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body class="page">
-    <div class="screen screen--list">
-
-        <header class="header header--with-logo">
+    <div class="screen">
+        <header class="header">
             <a href="accueil.html" class="header__logo" aria-label="Retour à l'accueil"></a>
             <h1 class="header__title">JEUX DE CARTES</h1>
         </header>
 
         <main class="screen__content">
-            <ul class="grid">
-                <li><a href="oracle_ge.html" class="tile">
-                    <span class="tile__image" role="img" aria-label="Oracle de Gé"></span>
-                    <span class="tile__name">Oracle de Gé</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Tarot de Marseille"></span>
-                    <span class="tile__name">Tarot de Marseille</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Tarot de Rider-Waite"></span>
-                    <span class="tile__name">Tarot de Rider-Waite</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Oracle des Miroirs"></span>
-                    <span class="tile__name">Oracle des Miroirs</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Oracle de la Triade"></span>
-                    <span class="tile__name">Oracle de la Triade</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Oracle de Belline"></span>
-                    <span class="tile__name">Oracle de Belline</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Petit Lenormand"></span>
-                    <span class="tile__name">Petit Lenormand</span>
-                </a></li>
-                <li><a href="#" class="tile">
-                    <span class="tile__image" role="img" aria-label="Jeu de cartes classique"></span>
-                    <span class="tile__name">Jeu de cartes classique</span>
-                </a></li>
-            </ul>
+            <div class="screen__tools"><button type="button" class="back" aria-label="Retour"></button></div>
+                <ul class="grid">
+                    <li><a href="oracle_ge.html" class="tile"><span class="tile__image"></span><span class="tile__name">Oracle de Gé</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Tarot de Marseille</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Tarot de Rider-Waite</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Oracle des Miroirs</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Oracle de la Triade</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Oracle de Belline</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Petit Lenormand</span></a></li>
+                    <li><a href="#" class="tile"><span class="tile__image"></span><span class="tile__name">Jeu de cartes classique</span></a></li>
+                </ul>
         </main>
 
         <nav class="tabbar" aria-label="Navigation de l'application">
             <a href="#" class="tabbar__item" title="Prise de photos" aria-label="Prise de photos">📷</a>
             <a href="favoris.html" class="tabbar__item" title="Liste des favoris" aria-label="Liste des favoris">❤️</a>
-            <a href="#" class="tabbar__item" title="Gestion du compte" aria-label="Gestion du compte">👤</a>
+            <a href="compte.html" class="tabbar__item" title="Gestion du compte" aria-label="Gestion du compte">👤</a>
         </nav>
-
     </div>
 </body>
 </html>
