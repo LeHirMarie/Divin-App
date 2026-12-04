@@ -8,19 +8,20 @@
     <script src="script.js" defer></script>
 </head>
 <body class="page">
-    <div class="screen screen--list">
-
-        <header class="header header--with-logo">
-            <a href="oracle_ge.html" class="header__logo" aria-label="Retour aux cartes"></a>
+    <div class="screen">
+        <header class="header">
+            <a href="accueil.html" class="header__logo" aria-label="Retour à l'accueil"></a>
             <h1 class="header__title">ORACLE DE GÉ</h1>
         </header>
 
         <main class="screen__content card" data-carte="1">
             <div class="card__tools">
-                <button type="button" class="fav" data-fav-key="carte-ge-1"
-                        data-fav-label="Oracle de Gé – 1. Le Soleil"
-                        aria-pressed="false" aria-label="Ajouter aux favoris"></button>
-                <a href="oracle_ge.html#carte-1" class="card__menu" aria-label="Liste des cartes">☰</a>
+                <button type="button" class="back" aria-label="Retour"></button>
+                <button type="button" class="fav" data-fav-key="carte-ge-1" data-fav-label="Oracle de Gé – 1. Le Soleil" aria-pressed="false" aria-label="Ajouter aux favoris"></button>
+                <details class="card__dropdown">
+                    <summary class="card__menu" aria-label="Liste des cartes">☰</summary>
+                    <ul class="favs__list card__list" data-liste-cartes></ul>
+                </details>
             </div>
 
             <h2 class="card__name">1. Le Soleil</h2>
@@ -29,24 +30,16 @@
             <p class="card__text">Cette carte annonce une période très positive, où les projets aboutissent avec succès. Elle symbolise la joie de vivre, l’optimisme, la vitalité retrouvée, et une certaine reconnaissance sociale.</p>
 
             <details class="accordion">
-                <summary>Amour</summary>
-                <p>Le soleil annonce une période de réussite professionnelle, où les efforts sont récompensés et les opportunités se présentent. 
-                    Il peut indiquer une promotion, un nouveau poste ou une augmentation de salaire. Pour les célibataires, cette carte évoque 
-                    une rencontre marquante, une relation prometteuse fondée sur la confiance et la bienveillance. 
-                    Le Soleil invite à exprimer ses sentiments avec authenticité et sans peur du rejet.</p>
-            </details>
-            <details class="accordion">
-                <summary>Travail</summary>
-                <p>Il annonce des rentrées d’argent, une amélioration de la situation matérielle, ou des investissements fructueux. 
-                    C’est une carte qui parle d’abondance et de prospérité acquise par des efforts personnels reconnus et récompensés. 
-                    Elle peut indiquer une aide financière bienvenue ou la finalisation heureuse d’une transaction importante (achat, vente, héritage). 
-                    Cette carte invite aussi à la générosité et au partage. Cependant, elle recommande de gérer avec sagesse cet afflux de ressources.</p>
+                <summary>Amour &amp; Travail</summary>
+                <p>Le Soleil annonce une période de réussite professionnelle, où les efforts sont récompensés et les opportunités se présentent. Il peut indiquer une promotion, un nouveau poste ou une augmentation de salaire. Pour les célibataires, cette carte évoque une rencontre marquante, une relation prometteuse fondée sur la confiance et la bienveillance. Le Soleil invite à exprimer ses sentiments avec authenticité et sans peur du rejet.</p>
             </details>
             <details class="accordion">
                 <summary>Argent</summary>
-                <p>Il parle d’une ambiance conviviale, de moments joyeux partagés avec les proches, parfois autour d’événements marquants comme un mariage, une naissance ect. 
-                    C’est une carte qui invite à profiter de la présence des êtres chers, à régler les différends et à créer des souvenirs précieux. 
-                    Elle peut aussi signaler le soutien familial lors d’une période charnière de vie. Si des tensions étaient présentes, elles s’apaisent sous la lumière du Soleil, permettant à chacun de s’exprimer sans crainte d’être jugé.</p>
+                <p>Il annonce des rentrées d’argent, une amélioration de la situation matérielle, ou des investissements fructueux. C’est une carte d’abondance et de prospérité acquise par des efforts personnels reconnus et récompensés. Elle peut indiquer une aide financière bienvenue ou la finalisation heureuse d’une transaction importante (achat, vente, héritage). Elle invite aussi à la générosité et au partage, tout en recommandant de gérer avec sagesse cet afflux de ressources.</p>
+            </details>
+            <details class="accordion">
+                <summary>Famille</summary>
+                <p>Il parle d’une ambiance conviviale, de moments joyeux partagés avec les proches, parfois autour d’événements marquants (mariage, naissance, etc.). C’est une carte qui invite à profiter de la présence des êtres chers, à régler les différends et à créer des souvenirs précieux. Elle peut aussi signaler le soutien familial lors d’une période charnière. Si des tensions étaient présentes, elles s’apaisent sous la lumière du Soleil, permettant à chacun de s’exprimer sans crainte d’être jugé.</p>
             </details>
             <details class="accordion">
                 <summary>Santé</summary>
@@ -57,9 +50,8 @@
         <nav class="tabbar" aria-label="Navigation de l'application">
             <a href="#" class="tabbar__item" title="Prise de photos" aria-label="Prise de photos">📷</a>
             <a href="favoris.html" class="tabbar__item" title="Liste des favoris" aria-label="Liste des favoris">❤️</a>
-            <a href="#" class="tabbar__item" title="Gestion du compte" aria-label="Gestion du compte">👤</a>
+            <a href="compte.html" class="tabbar__item" title="Gestion du compte" aria-label="Gestion du compte">👤</a>
         </nav>
-
     </div>
 </body>
 </html>
