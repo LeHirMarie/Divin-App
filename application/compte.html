@@ -21,17 +21,19 @@
             </div>
 
             <span class="account__photo" role="img" aria-label="Photo de profil"></span>
-            <h2 class="card__name" data-pseudo></h2>
+            <!-- PHP : pseudo de l'utilisateur -->
+            <h2 class="card__name">Invité</h2>
 
-            <!-- Générés par script.js -->
             <section class="favs">
                 <h2 class="favs__title">Favoris</h2>
-                <nav class="circles" data-compte-favoris aria-label="Mes favoris"></nav>
+                <!-- PHP : les 3 premiers favoris sous forme de ronds -->
+                <nav class="circles" aria-label="Mes favoris"></nav>
             </section>
 
             <section class="favs">
                 <h2 class="favs__title">Vus récemment</h2>
-                <ul class="favs__list" data-recents></ul>
+                <!-- PHP : les 3 dernières cartes vues -->
+                <ul class="favs__list"></ul>
             </section>
         </main>
 
